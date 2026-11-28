@@ -16,4 +16,10 @@ export const FOUNDATION = {
   regon: '54535439700000',
 }
 
+// Software house that builds the site, linked by name in the footer
+export const ZERYA = {
+  name: 'Zerya',
+  url: 'https://zerya.dev',
+}
+
 export const SOURCE_CODE_URL = 'https://github.com/Hack4Krak/Hack4KrakSite'

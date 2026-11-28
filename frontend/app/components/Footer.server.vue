@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { FOOTER_CONTACTS, FOOTER_FOUNDATION_NOTE, FOOTER_LINKS, FOOTER_SOCIALS } from '~~/content/footer'
-import { FOUNDATION, SOURCE_CODE_URL, TAGLINE } from '~~/content/organization'
+import { FOUNDATION, SOURCE_CODE_URL, TAGLINE, ZERYA } from '~~/content/organization'
 
 withDefaults(defineProps<{
   separator?: boolean
@@ -51,6 +51,11 @@ const COLUMNS = [
               {{ runtimeConfig.gitBranch }}@{{ runtimeConfig.gitCommit }}
             </ULink>
           </template>
+        </p>
+        <p class="-mt-3 text-xs text-dimmed">
+          Zrobione przez <ULink :to="ZERYA.url" target="_blank" class="text-muted hover:text-default">
+            {{ ZERYA.name }}
+          </ULink>
         </p>
       </div>
 
