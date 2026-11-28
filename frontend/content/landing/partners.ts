@@ -1,4 +1,4 @@
-import { CONTACT_MAIL } from '../organization'
+import { CONTACT_MAIL, ZERYA } from '../organization'
 
 export type LandingPartnerVariant = 'featured' | 'standard' | 'placeholder'
 
@@ -35,8 +35,8 @@ export const LANDING_PARTNERS: LandingPartner[] = [
     variant: 'featured',
   },
   {
-    name: 'Zerya',
-    url: 'https://zerya.dev',
+    name: ZERYA.name,
+    url: ZERYA.url,
     tagline: 'Partner technologiczny',
     logo: '/img/partners/zerya.webp',
     logoAspect: 2.0,
