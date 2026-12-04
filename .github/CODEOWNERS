@@ -2,10 +2,10 @@
 *  @Norbiros
 
 # Backend Team
-/backend/  @Hack4Krak/Backend
+/backend/  @Zerya-Foundation/Backend
 
 # Frontend Team
-/frontend/ @Hack4Krak/Frontend
+/frontend/ @Zerya-Foundation/Frontend
 
 # Excluded files
 /frontend/openapi/
