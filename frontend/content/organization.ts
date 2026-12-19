@@ -11,7 +11,7 @@ export const FOUNDATION = {
   // White on transparent, for dark backgrounds
   logo: '/img/zerya-foundation.svg',
   statuteUrl: 'https://foundation.zerya.dev/statut',
-  linkedinUrl: 'https://www.linkedin.com/company/106599783/',
+  linkedinUrl: 'https://www.linkedin.com/company/zeryafoundation',
   city: 'Kraków',
   krs: '0001257372',
   nip: '9452333696',

@@ -31,7 +31,7 @@ export const TIKTOK: Social = {
   label: 'TikTok',
   icon: 'ic:baseline-tiktok',
   pixelIcon: 'pixelarticons:tiktok',
-  to: 'https://www.tiktok.com/@fundacja.zerya',
+  to: 'https://www.tiktok.com/@zerya.foundation',
   target: '_blank',
 }
 
@@ -47,7 +47,7 @@ export const LINKEDIN: Social = {
   label: 'LinkedIn',
   icon: 'mdi:linkedin',
   pixelIcon: 'pixelarticons:linkedin',
-  to: 'https://www.linkedin.com/company/106599783/',
+  to: 'https://www.linkedin.com/company/zeryafoundation',
   target: '_blank',
 }
 
