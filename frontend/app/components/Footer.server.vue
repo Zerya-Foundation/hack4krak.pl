@@ -9,7 +9,6 @@ withDefaults(defineProps<{
 })
 
 const runtimeConfig = useRuntimeConfig().public
-const foundationHost = new URL(FOUNDATION.url).host
 
 const COLUMNS = [
   { title: 'Kontakt', links: FOOTER_CONTACTS },
@@ -83,7 +82,7 @@ const COLUMNS = [
           {{ FOOTER_FOUNDATION_NOTE }}
         </p>
         <ULink :to="FOUNDATION.url" target="_blank" class="inline-flex items-center gap-2 self-start text-primary hover:underline">
-          {{ foundationHost }}
+          {{ FOUNDATION.name }}
           <UIcon name="pixelarticons:external-link" class="size-4" />
         </ULink>
       </div>
