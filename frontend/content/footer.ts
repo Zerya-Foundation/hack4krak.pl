@@ -1,4 +1,4 @@
-import { DISCORD, INSTAGRAM, LINKEDIN, TIKTOK, X } from './landing/socials'
+import { DISCORD, FACEBOOK, INSTAGRAM, LINKEDIN, TIKTOK } from './landing/socials'
 import { CONTACT_MAIL, CONTACT_PHONE, SOURCE_CODE_URL } from './organization'
 
 export interface FooterLink {
@@ -10,7 +10,7 @@ export interface FooterLink {
 
 export const FOOTER_FOUNDATION_NOTE = 'Fundację założył zespół Hack4Krak, żeby przygotowywać wydarzenia na większą skalę.'
 
-export const FOOTER_SOCIALS: FooterLink[] = [DISCORD, INSTAGRAM, TIKTOK, X, LINKEDIN]
+export const FOOTER_SOCIALS: FooterLink[] = [DISCORD, INSTAGRAM, TIKTOK, FACEBOOK, LINKEDIN]
   .map(({ label, pixelIcon, to, target }) => ({ label, icon: pixelIcon, to, target }))
 
 export const FOOTER_CONTACTS: FooterLink[] = [

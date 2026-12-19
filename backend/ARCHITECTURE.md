@@ -37,6 +37,6 @@ following modules:
 
 - [`tests/`](tests/) - Contains integration tests for the application.\
   Slow or expensive ones are marked with `#[cfg(feature = "full-test-suite")]` attribute.
-- [`TasksTemplate/`](TasksTemplate) - Git submodule of the [TaskTemplate](https://github.com/Hack4Krak/TasksTemplate)
+- [`TasksTemplate/`](TasksTemplate) - Git submodule of the [TaskTemplate](https://github.com/Zerya-Foundation/TasksTemplate)
   repository.\
   It is used to define CTF tasks in a data-driven way.

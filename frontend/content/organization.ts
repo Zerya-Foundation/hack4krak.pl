@@ -11,7 +11,7 @@ export const FOUNDATION = {
   // White on transparent, for dark backgrounds
   logo: '/img/zerya-foundation.svg',
   statuteUrl: 'https://foundation.zerya.dev/statut',
-  linkedinUrl: 'https://www.linkedin.com/company/zerya-foundation/',
+  linkedinUrl: 'https://www.linkedin.com/company/106599783/',
   city: 'Kraków',
   krs: '0001257372',
   nip: '9452333696',
@@ -25,4 +25,4 @@ export const ZERYA = {
   schemaId: 'https://zerya.dev/#identity',
 }
 
-export const SOURCE_CODE_URL = 'https://github.com/Hack4Krak/Hack4KrakSite'
+export const SOURCE_CODE_URL = 'https://github.com/Zerya-Foundation/hack4krak.pl'

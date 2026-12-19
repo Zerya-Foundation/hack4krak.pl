@@ -23,7 +23,7 @@ export const INSTAGRAM: Social = {
   label: 'Instagram',
   icon: 'mdi:instagram',
   pixelIcon: 'pixelarticons:instagram',
-  to: 'https://www.instagram.com/hack4krak/',
+  to: 'https://www.instagram.com/zerya.foundation/',
   target: '_blank',
 }
 
@@ -31,15 +31,15 @@ export const TIKTOK: Social = {
   label: 'TikTok',
   icon: 'ic:baseline-tiktok',
   pixelIcon: 'pixelarticons:tiktok',
-  to: 'https://www.tiktok.com/@hack4krakctf',
+  to: 'https://www.tiktok.com/@fundacja.zerya',
   target: '_blank',
 }
 
-export const X: Social = {
-  label: 'X',
-  icon: 'hugeicons:new-twitter',
-  pixelIcon: 'pixelarticons:x',
-  to: 'https://x.com/hack4krak',
+export const FACEBOOK: Social = {
+  label: 'Facebook',
+  icon: 'mdi:facebook',
+  pixelIcon: 'pixelarticons:facebook',
+  to: 'https://www.facebook.com/people/Fundacja-Zerya/61573226541589/',
   target: '_blank',
 }
 
@@ -47,7 +47,7 @@ export const LINKEDIN: Social = {
   label: 'LinkedIn',
   icon: 'mdi:linkedin',
   pixelIcon: 'pixelarticons:linkedin',
-  to: 'https://pl.linkedin.com/company/hack4krak',
+  to: 'https://www.linkedin.com/company/106599783/',
   target: '_blank',
 }
 
@@ -59,4 +59,4 @@ export const EMAIL: Social = {
   target: '_blank',
 }
 
-export const LANDING_SOCIALS: Social[] = [DISCORD, INSTAGRAM, TIKTOK, X, LINKEDIN, EMAIL]
+export const LANDING_SOCIALS: Social[] = [DISCORD, INSTAGRAM, TIKTOK, FACEBOOK, LINKEDIN, EMAIL]

@@ -53,7 +53,7 @@ And more defined are defined in [env.rs](src/utils/env.rs)...
 
 ## 🚤 Submodules
 
-This repository parses the [TasksTemplate](https://github.com/Hack4Krak/TasksTemplate) repository to display tasks in a
+This repository parses the [TasksTemplate](https://github.com/Zerya-Foundation/TasksTemplate) repository to display tasks in a
 data-driven way.
 For development purposes, the template repository is included as
 a [Git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules).

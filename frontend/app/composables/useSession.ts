@@ -1,5 +1,5 @@
 // Current auth implementation is temporary and missing many features.
-// See: https://github.com/Hack4Krak/Hack4KrakSite/issues/435
+// See: https://github.com/Zerya-Foundation/hack4krak.pl/issues/435
 
 export default function useSession() {
   const { $auth } = useNuxtApp()
