@@ -1,10 +1,42 @@
 <script setup lang="ts">
 import LANDING_CONTENT from '~~/content/landing/page'
-import { TAGLINE } from '~~/content/organization'
+import { FOUNDATION, TAGLINE } from '~~/content/organization'
 
 useSeoMeta({
   title: 'Strona Główna',
 })
+
+const { event } = LANDING_CONTENT
+
+useSchemaOrg([
+  defineEvent({
+    name: `${LANDING_CONTENT.title} ${new Date(event.startDate).getFullYear()}`,
+    description: TAGLINE.replace('\n', ' '),
+    image: '/img/edition-2026/audience.webp',
+    startDate: event.startDate,
+    endDate: event.endDate,
+    eventStatus: 'EventScheduled',
+    eventAttendanceMode: 'OfflineEventAttendanceMode',
+    isAccessibleForFree: true,
+    location: {
+      '@type': 'Place',
+      'name': event.venue.name,
+      'address': {
+        '@type': 'PostalAddress',
+        'streetAddress': event.venue.streetAddress,
+        'postalCode': event.venue.postalCode,
+        'addressLocality': event.venue.city,
+        'addressCountry': 'PL',
+      },
+    },
+    // No @id here: the schema.org graph merges nodes by @id and folded the foundation into the site identity
+    organizer: {
+      '@type': 'NGO',
+      'name': FOUNDATION.name,
+      'url': FOUNDATION.url,
+    },
+  }),
+])
 
 const { proxy } = useScriptUmamiAnalytics()
 </script>

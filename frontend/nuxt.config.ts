@@ -2,6 +2,7 @@ import dotenv from 'dotenv'
 import { defineOrganization } from 'nuxt-schema-org/schema'
 import { shikiLangNames, shikiTheme } from './app/utils/shiki'
 import { getNodeTransforms } from './app/utils/vite-node-transforms'
+import { FOUNDATION } from './content/organization'
 
 dotenv.config({ path: '../.env' })
 
@@ -198,18 +199,13 @@ export default defineNuxtConfig({
 
       email: 'kontakt@hack4krak.pl',
       foundingDate: '2024-10-14',
-      numberOfEmployees: {
-        '@type': 'QuantitativeValue',
-        'minValue': 10,
-        'maxValue': 25,
-      },
 
-      sameAs: [
-        'https://www.instagram.com/hack4krak/',
-        'https://www.linkedin.com/company/hack4krak/',
-        'https://www.facebook.com/profile.php?id=61573226541589',
-        'https://github.com/Hack4Krak',
-      ],
+      parentOrganization: {
+        '@type': 'NGO',
+        '@id': FOUNDATION.schemaId,
+        'name': FOUNDATION.name,
+        'url': FOUNDATION.url,
+      },
     }),
   },
   // Temporarily disable nuxt-ogimage (#559)

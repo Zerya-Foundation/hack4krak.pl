@@ -6,6 +6,8 @@ export const CONTACT_PHONE = '+48 571 493 707'
 export const FOUNDATION = {
   name: 'Fundacja Zerya',
   url: 'https://foundation.zerya.dev',
+  // Same @id as the identity in foundation.zerya.dev's JSON-LD, so both graphs name one entity
+  schemaId: 'https://foundation.zerya.dev/#identity',
   // White on transparent, for dark backgrounds
   logo: '/img/zerya-foundation.svg',
   statuteUrl: 'https://foundation.zerya.dev/statut',
@@ -20,6 +22,7 @@ export const FOUNDATION = {
 export const ZERYA = {
   name: 'Zerya',
   url: 'https://zerya.dev',
+  schemaId: 'https://zerya.dev/#identity',
 }
 
 export const SOURCE_CODE_URL = 'https://github.com/Hack4Krak/Hack4KrakSite'

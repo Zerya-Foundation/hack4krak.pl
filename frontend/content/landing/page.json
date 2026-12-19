@@ -4,10 +4,13 @@
     "edition": 4,
     "dateDisplay": "20–21 marca 2027",
     "startDate": "2027-03-20T09:00:00+01:00",
+    "endDate": "2027-03-21",
     "expectedParticipants": 200,
     "venue": {
       "name": "Uniwersytet Komisji Edukacji Narodowej w Krakowie",
       "address": "ul. Podchorążych 2, 30-084 Kraków",
+      "streetAddress": "ul. Podchorążych 2",
+      "postalCode": "30-084",
       "city": "Kraków",
       "mapsUrl": "https://www.openstreetmap.org/?mlat=50.073806556912345&mlon=19.908402799575054#map=17/50.073806556912345/19.908402799575054",
       "lat": 50.073806556912345,
