@@ -4,7 +4,7 @@ export const CONTACT_MAIL = 'kontakt@hack4krak.pl'
 export const CONTACT_PHONE = '+48 571 493 707'
 
 export const FOUNDATION = {
-  name: 'Fundacja Zerya',
+  name: 'Zerya Foundation',
   url: 'https://foundation.zerya.dev',
   // Same @id as the identity in foundation.zerya.dev's JSON-LD, so both graphs name one entity
   schemaId: 'https://foundation.zerya.dev/#identity',
